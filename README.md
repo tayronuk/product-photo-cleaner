@@ -32,4 +32,6 @@ It reads jpg, png, webp, bmp and tiff. If a photo fails, the script skips it and
 
 Glass, thin chains and white products on a white table can lose some edges, so check the results.
 
+If lines or patterns from the table stay in the picture, try `--model u2net`. It removes busy backgrounds more completely.
+
 To run the tests: `pip install pytest`, then `pytest`.
