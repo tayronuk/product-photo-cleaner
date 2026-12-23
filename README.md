@@ -1,5 +1,7 @@
 # Product Photo Cleaner
 
+[Türkçe](README.tr.md)
+
 A Python script that cleans up a folder of product photos. It removes the background, puts the product on white and makes the colors a bit stronger.
 
 ![A mug on a desk, before and after](docs/before-after.png)
